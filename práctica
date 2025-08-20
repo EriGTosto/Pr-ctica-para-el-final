@@ -1,0 +1,11 @@
+bandera=True
+while bandera:
+  try:
+    numero=int(input("Ingrese un número entero positivo: "))
+    if numero<0:
+      numero=int(input("El número ingresado es inválido. Ingrese nuevamente: "))
+    else: 
+      bandera=False
+  except ValueError:
+    print("Error. Ingreso no válido.")
+print("El número ingresado es: ", numero)
